@@ -19,3 +19,6 @@ It is defined to be independent of how small or big the data is.
 3. Run the Khooshe.py
 4. After processed finished successfully, copy the 'tiles' folder to 'Visualizer/static' folder
 5. Open the 'Visualizer/khoose_visualizer.html' file
+
+##Note:
+If you are using your data points, the format should be CSV file with Longitude in first column and Latitude in second column, see example [Sample Points](https://github.com/MBoustani/Khooshe/blob/master/sample_points/sample_points.csv)
