@@ -12,3 +12,8 @@ It is defined to be independent of how small or big the data is.
 5. classifies points belongs to each centroid
 
 ## How to use Khooshe:
+1. Check in code by "git clone https://github.com/MBoustani/Khooshe.git"
+2. Copy [Sample Points](https://github.com/MBoustani/Khooshe/blob/master/sample_points/sample_points.csv) to the Khooshe folder
+3. Run the Khooshe.py
+4. After processed finished successfully, copy the 'tiles' folder to 'Visualizer/static' folder
+5. Open the 'Visualizer/khoose_visualizer.html' file
