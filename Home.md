@@ -22,3 +22,5 @@ It is defined to be independent of how small or big the data is.
 
 ##Note:
 If you are using your data points, the format should be CSV file with Longitude in first column and Latitude in second column, see example [Sample Points](https://github.com/MBoustani/Khooshe/blob/master/sample_points/sample_points.csv)
+
+##[Demo](http://mboustani.github.io/khooshe.html)
