@@ -10,6 +10,8 @@ It is defined to be independent of how small or big the data is.
 3. finds center of each cluster (centroid)
 4. store all centroid as one layer
 5. classifies points belongs to each centroid
+6. repeat steps 2 to 5 till there are no more centroid available
+7. stores actual points data as a layer
 
 ## How to use Khooshe:
 1. Check in code by "git clone https://github.com/MBoustani/Khooshe.git"
