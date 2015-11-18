@@ -18,7 +18,7 @@ It is defined to be independent of how small or big the data is.
 2. Install scipy - `pip install scipy`
 
 ## How to use Khooshe:
-1. Make sure install requirements
+1. Make sure you installed requirements
 2. Check in code by "git clone https://github.com/MBoustani/Khooshe.git"
 3. Copy [Sample Points](https://github.com/MBoustani/Khooshe/blob/master/sample_points/sample_points.csv) to the Khooshe folder
 4. Run the Khooshe.py
