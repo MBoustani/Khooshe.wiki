@@ -16,6 +16,7 @@ It is defined to be independent of how small or big the data is.
 ## Requirements
 1. Install gfortran and libatlas-base-dev. For mac users libatlas-base-dev is not required as it must be there already. You can install gcc through brew to get fortran compiler - `brew install gcc --without-multilib`
 2. Install scipy - `pip install scipy`
+3. Install numpy - `pip install numpy`
 
 ## How to use Khooshe:
 1. Make sure you installed requirements
