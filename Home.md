@@ -14,11 +14,12 @@ It is defined to be independent of how small or big the data is.
 7. stores actual points data as a layer
 
 ## How to use Khooshe:
-1. Check in code by "git clone https://github.com/MBoustani/Khooshe.git"
-2. Copy [Sample Points](https://github.com/MBoustani/Khooshe/blob/master/sample_points/sample_points.csv) to the Khooshe folder
-3. Run the Khooshe.py
-4. After processed finished successfully, copy the 'tiles' folder to 'Visualizer/static' folder
-5. Open the 'Visualizer/khoose_visualizer.html' file
+1. Make sure install numpy and scipy
+2. Check in code by "git clone https://github.com/MBoustani/Khooshe.git"
+3. Copy [Sample Points](https://github.com/MBoustani/Khooshe/blob/master/sample_points/sample_points.csv) to the Khooshe folder
+4. Run the Khooshe.py
+5. After processed finished successfully, copy the 'tiles' folder to 'Visualizer/static' folder
+6. Open the 'Visualizer/khoose_visualizer.html' file
 
 ##Note:
 If you are using your data points, the format should be CSV file with Longitude in first column and Latitude in second column, see example [Sample Points](https://github.com/MBoustani/Khooshe/blob/master/sample_points/sample_points.csv)
