@@ -30,9 +30,8 @@ It is defined to be independent of how small or big the data is.
 ##Note:
 If you are using your data points, the format should be CSV file with Latitude in first column and Longitude in second column, see example [Sample Points](https://github.com/MBoustani/Khooshe/blob/master/sample_points/sample_points.csv)
 
-##[Demo](http://mboustani.github.io/khooshe.html)
-##[Demo-OpenLayer](http://smadha.github.io/khooshe_openlayers.html)
-## You can integrate khooshe on your openlayer 3 app using below code
+### Integrating with other openlayer apps
+You can integrate khooshe on your openlayer 3 app using below code
 
 			// Initialize khooshe with instance of OL map
 			khooshe.init(map)
@@ -40,3 +39,6 @@ If you are using your data points, the format should be CSV file with Latitude i
 			khooshe.initKhoosheLayer()
 			// Initialize a Khooshe layer on a different base tile folder
 			khooshe.initKhoosheLayer('static/tiles_sample/','yellow')
+
+##[Demo](http://mboustani.github.io/khooshe.html)
+##[Demo-OpenLayer](http://smadha.github.io/khooshe_openlayers.html)
