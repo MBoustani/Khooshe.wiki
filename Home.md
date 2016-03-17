@@ -40,5 +40,10 @@ You can integrate khooshe on your openlayer 3 app using below code
 			// Initialize a Khooshe layer on a different base tile folder
 			khooshe.initKhoosheLayer('static/tiles_sample/','yellow')
 
+### openlayer docs
+1. Use 	`khooshe.DEBUG = true` for console logs
+2. khooshe-ol supports openlayer popups. By default they are not displayed but you can turn the feature on by `khooshe.init(map, true)`
+3. khooshe-ol also allows custom popups. khooshe-ol adds new field `popup_content` while populating `ol.Feature`. You can disable default popups and add your own event. See sample code at https://github.com/MBoustani/Khooshe/blob/master/Visualizer/static/js/khooshe-ol.js#L19
+
 ##[Demo](http://mboustani.github.io/khooshe.html)
 ##[Demo-OpenLayer](http://smadha.github.io/khooshe_openlayers.html)
