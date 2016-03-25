@@ -28,7 +28,7 @@ It is defined to be independent of how small or big the data is.
 7. Another version offers khooshe integrated with Openlayers 3. Open 'Visualizer/khooshe_openlayers.html' using same server
 
 ##Note:
-If you are using your data points, the format should be CSV file with Latitude in first column and Longitude in second column, see example [Sample Points](https://github.com/MBoustani/Khooshe/blob/master/sample_points/sample_points.csv)
+If you are using your data points, the format should be CSV file with Latitude in first column, Longitude in second column and popup content in 3rd column, see example [Sample Points](https://github.com/MBoustani/Khooshe/blob/master/sample_points/sample_points.csv)
 
 ### Integrating with other openlayer apps
 You can integrate khooshe on your openlayer 3 app using below code
