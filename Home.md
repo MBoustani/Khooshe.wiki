@@ -4,6 +4,9 @@
 Khooshe is for visualizing Big Data Points (GeoSpatial points data (latitude and longitudes)).
 It is defined to be independent of how small or big the data is.
 
+## Instalation:
+`pip install Khooshe`
+
 ## How it works:
 1. gets all point data (latitude and longitude)
 2. finds some cluster from all points
