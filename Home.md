@@ -6,6 +6,7 @@ It is defined to be independent of how small or big the data is.
 
 ## Instalation:
 Install Khooshe if only going to use `run_khooshe` function inside your own program, otherwise no need to install it and follow next section ("How it works")
+
 `pip install Khooshe`
 
 ## How it works:
